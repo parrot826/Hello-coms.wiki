@@ -1,0 +1,2 @@
+Welcome to the Hello-coms wiki!
+I'm currently planning to make this an unblocked website so if you want to play a unblocked website play this when I'm done working on this and you can spread this website
